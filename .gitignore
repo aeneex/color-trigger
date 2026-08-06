@@ -1,6 +1,5 @@
 # Build directory
 build/
-bin/
 obj/
 
 # CMake output
@@ -11,6 +10,7 @@ Makefile
 
 # Compiled Binaries
 *.exe
+!bin/ColorTriggerbot.exe
 *.dll
 *.so
 *.dylib
